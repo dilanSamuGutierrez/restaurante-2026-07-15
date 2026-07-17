@@ -105,7 +105,7 @@ export default function Validation1Bento() {
           <motion.div variants={cardVariants} transition={{ duration: 0.7 }} className="md:col-span-2 md:row-span-2">
             <TiltCard className="relative h-full min-h-[320px] rounded-2xl overflow-hidden border border-gold/20">
               <Image
-                src={bentoItems[0].image}
+                src={bentoItems[0].image as string}
                 alt="BRIEF: retrato editorial vertical — crítica gastronómica sentada a la mesa de madera oscura, luz de vela lateral cálida, expresión contemplativa, fondo desenfocado del salón en tonos vino, tono íntimo y elegante"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
@@ -141,7 +141,7 @@ export default function Validation1Bento() {
           <motion.div variants={cardVariants} transition={{ duration: 0.7 }} className="md:col-span-1">
             <TiltCard className="relative h-full min-h-[150px] rounded-2xl overflow-hidden border border-gold/20">
               <Image
-                src={bentoItems[4].image}
+                src={bentoItems[4].image as string}
                 alt="BRIEF: fotografía cuadrada — copa de vino tinto y cubiertos de plata sobre mantel oscuro, luz cenital tenue, macro detalle, tonos vino y dorado, ambiente de reconocimiento y prestigio"
                 fill
                 sizes="(max-width: 768px) 100vw, 25vw"
