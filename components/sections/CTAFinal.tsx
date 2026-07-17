@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { motion, useMotionValue, useSpring } from "framer-motion";
+import { motion, useMotionValue, useSpring, type HTMLMotionProps } from "framer-motion";
 import { site } from "@/lib/data";
 
 function useCountdown(target: Date) {
@@ -20,7 +20,7 @@ function useCountdown(target: Date) {
   };
 }
 
-function MagneticButton({ children, ...props }: React.ButtonHTMLAttributes<HTMLButtonElement>) {
+function MagneticButton({ children, ...props }: HTMLMotionProps<"button">) {
   const ref = useRef<HTMLButtonElement>(null);
   const x = useMotionValue(0);
   const y = useMotionValue(0);
